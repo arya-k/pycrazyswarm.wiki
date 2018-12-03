@@ -32,3 +32,5 @@ Code leveraging the API, i.e. our standard ML code, is placed in the master fold
 In the env class, we create an env modeled off of OpenAI's Env classes, with the same step, reset, render and close functions. We implement a lock-step control scheme, and compute our cost functions within this code. This code is significantly faster than the now-depreciated Gazebo version of our code - it runs at about 700x realtime (vs. Gazebo's 0.5x).
 
 Finally, we implement two styles of Visualizer, using the Matplotlib and Vispy libraries. They simply provide a way to view that the physics engine is realistic, and that the policy functions are acting as expected.
+
+`ppo.py` is a sample script, that aims to get the drone to hover at a height of 1m off of the ground, using Kl-min Proximal Policy Optimizations.
